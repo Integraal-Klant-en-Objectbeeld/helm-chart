@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   iko:
   - apiVersion: v2
+    appVersion: 1.6.1
+    created: "2026-12-15T16:19:13.414049697Z"
+    description: A Helm chart for Integraal Klant Objectbeeld (IKO)
+    digest: dcca3b6dcbf26b87b363ae5d237bbdaeaee492169e52c9527cbdfd2a39ca9466
+    name: iko
+    type: application
+    urls:
+    - https://github.com/Integraal-Klant-en-Objectbeeld/helm-chart/releases/download/iko-1.8.0/iko-1.8.0.tgz
+    version: 1.8.0
+  - apiVersion: v2
     appVersion: 1.5.2
     created: "2026-11-27T09:07:41.837234485Z"
     description: A Helm chart for Integraal Klant Objectbeeld (IKO)
@@ -251,4 +261,4 @@ entries:
     urls:
     - https://github.com/Integraal-Klant-en-Objectbeeld/helm-chart/releases/download/iko-0.1.0/iko-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-27T09:07:41.837425929Z"
+generated: "2026-12-15T16:19:13.414257313Z"
